@@ -2606,10 +2606,10 @@ is-url@^1.2.4:
   resolved "https://registry.yarnpkg.com/is-url/-/is-url-1.2.4.tgz#04a4df46d28c4cff3d73d01ff06abeb318a1aa52"
   integrity sha512-ITvGim8FhRiYe4IQ5uHSkj7pVaPDrCTkNd3yq3cV7iZAcJdHTUMPMEHcqSOy9xZ9qFenQCvi+2wjH9a1nXqHww==
 
-isbot@^5.1.40, isbot@^5.2.4:
-  version "5.2.4"
-  resolved "https://registry.yarnpkg.com/isbot/-/isbot-5.2.4.tgz#ac68d6537a5ca87ed9c29dcd7fe80a215e6c8e96"
-  integrity sha512-qFPSy82nnxEUrHdKpIQPVpYwsGJqL/+VGWYVYP5c8XMOyRRPDVb1C5ZMwmKs3nB4Evsw/ux0WqHBkf2UUawC1A==
+isbot@^5.1.40, isbot@^5.2.5:
+  version "5.2.5"
+  resolved "https://registry.yarnpkg.com/isbot/-/isbot-5.2.5.tgz#2dc1f350fa92096ab65df8680854590b9accece8"
+  integrity sha512-gspMa/NLiRYqjwiqbvtnUdqNTkeERrELY3L8ZmVmpqiX0k28zyu9mrMYNNQACbhUhIVaD4kVlTmoCIb0/9FUFA==
 
 jay-peg@^1.1.1:
   version "1.1.1"
