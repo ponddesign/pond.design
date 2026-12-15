@@ -120,7 +120,7 @@
   "education": [
     {
       "institution": "University of Missouri-Columbia",
-      "area": "Journalism",
+      "area": "Emphasis in Strategic Communication (Advertising), with coursework in Computer Science",
       "studyType": "Bachelor of Journalism",
       "startDate": "2004-01-31",
       "endDate": "2007-12-31",
@@ -142,119 +142,34 @@
   "publications": [],
   "skills": [
     {
-      "name": "Design Tokens",
+      "name": "Design Systems & Tokens",
       "level": "",
       "keywords": []
     },
     {
-      "name": "Figma (Software)",
+      "name": "User Experience (UX)",
       "level": "",
       "keywords": []
     },
     {
-      "name": "TypeScript",
+      "name": "UI Design",
       "level": "",
       "keywords": []
     },
     {
-      "name": "Web Design",
+      "name": "Figma",
       "level": "",
       "keywords": []
     },
     {
-      "name": "HTML",
+      "name": "AI Design-to-Code Workflows",
       "level": "",
-      "keywords": []
+      "keywords": ["Figma MCP"]
     },
     {
-      "name": "WordPress",
+      "name": "AI-Assisted Development",
       "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Illustrator",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Jest",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "JIRA",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Node.js",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "User Experience",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Photoshop",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Multivariate Testing",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Google Tag Manager",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "React.js",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Perl",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Atom",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Google Analytics",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Web Analytics",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Management",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Design Systems",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Graphic Design",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Github",
-      "level": "",
-      "keywords": []
+      "keywords": ["Claude", "Cursor", "Copilot", "T3"]
     },
     {
       "name": "Web Development",
@@ -262,17 +177,27 @@
       "keywords": []
     },
     {
-      "name": "Travel Photography",
+      "name": "JavaScript & TypeScript",
       "level": "",
       "keywords": []
     },
     {
-      "name": "npm",
+      "name": "React",
       "level": "",
       "keywords": []
     },
     {
-      "name": "Confluence",
+      "name": "HTML & CSS",
+      "level": "",
+      "keywords": ["SASS"]
+    },
+    {
+      "name": "Node.js",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Webpack/Vite",
       "level": "",
       "keywords": []
     },
@@ -282,67 +207,7 @@
       "keywords": []
     },
     {
-      "name": "vim",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Single Page Applications",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "SASS",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Team Leadership",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "UX",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Project Management",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "E-commerce",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Webpack",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Agile Project Management",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "CSS",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "Responsive Web Design",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "User Interface Design",
-      "level": "",
-      "keywords": []
-    },
-    {
-      "name": "JavaScript",
+      "name": "Analytics & A/B Testing",
       "level": "",
       "keywords": []
     },
@@ -352,7 +217,17 @@
       "keywords": []
     },
     {
-      "name": "React",
+      "name": "Team Leadership",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Agile Project Management",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Jira & Confluence",
       "level": "",
       "keywords": []
     }

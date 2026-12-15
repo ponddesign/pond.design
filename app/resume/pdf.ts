@@ -17,7 +17,12 @@ import {
 } from '@react-pdf/renderer';
 import { createElement as h, type ReactNode } from 'react';
 import type resumeJson from '../data/resume.json';
-import { formatMonthYearUTC, formatYearUTC, toParagraphs } from './format.ts';
+import {
+  formatMonthYearUTC,
+  formatSkill,
+  formatYearUTC,
+  toParagraphs,
+} from './format.ts';
 
 export type Resume = typeof resumeJson;
 
@@ -260,7 +265,9 @@ export function ResumeDocument({ resume }: { resume: Resume }) {
         h(
           View,
           { style: styles.tags },
-          ...resume.skills.map((skill) => tag('muted', skill.name, skill.name)),
+          ...resume.skills.map((skill) =>
+            tag('muted', formatSkill(skill), skill.name),
+          ),
         ),
       ),
       section(
