@@ -7,6 +7,7 @@ import Tag from '~/components/Tag';
 import resume from '~/data/resume.json';
 import {
   formatMonthYearUTC,
+  formatSkill,
   formatYearUTC,
   RESUME_PDF_PATH,
   resumePdfFileName,
@@ -123,7 +124,7 @@ export default function Index() {
         >
           {resume.skills.map((skill) => (
             <Tag key={skill.name} variant="muted" className="mb-3 mr-2">
-              {skill.name}
+              {formatSkill(skill)}
             </Tag>
           ))}
         </Section>

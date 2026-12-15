@@ -36,3 +36,9 @@ export const toParagraphs = (text: string) =>
     .split(/\n+/)
     .map((paragraph) => paragraph.trim())
     .filter(Boolean);
+
+/** A skill's label, with any grouped keywords, e.g. "Atlassian Tools (Jira, Confluence)". */
+export const formatSkill = (skill: { name: string; keywords: string[] }) =>
+  skill.keywords.length
+    ? `${skill.name} (${skill.keywords.join(', ')})`
+    : skill.name;
