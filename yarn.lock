@@ -1279,18 +1279,18 @@
     "@react-pdf/primitives" "^4.4.0"
     "@react-pdf/stylesheet" "^6.3.2"
 
-"@react-router/dev@8.5.1":
-  version "8.5.1"
-  resolved "https://registry.yarnpkg.com/@react-router/dev/-/dev-8.5.1.tgz#3e435201bf4b585a48e9da5a9ec5153b1ad5739c"
-  integrity sha512-1NQ/lP8m7Kd9G4cGKPoEMZe0qcWOnRkf8QxpAcnX/3V5wJp+/mDvM9QUqwUxI+RywytNNGtc4uuDFhwt0xMLbg==
+"@react-router/dev@8.5.5":
+  version "8.5.5"
+  resolved "https://registry.yarnpkg.com/@react-router/dev/-/dev-8.5.5.tgz#dc5ef47a527f35e6eded3ea6673d2d7fdc91da87"
+  integrity sha512-GrTzvkX3Zyj3WA9GlrM7U+dlWJ7A0rUmntkEVtogPydVInqKiEOY0d+zD0Uo58mw8JBlcGwN3FPnsYVzFa6q7w==
   dependencies:
     "@babel/core" "^7.29.7"
     "@babel/generator" "^7.29.7"
     "@babel/parser" "^7.29.7"
     "@babel/traverse" "^7.29.7"
     "@babel/types" "^7.29.7"
-    "@react-router/node" "8.5.1"
-    "@remix-run/node-fetch-server" "^0.14.1"
+    "@react-router/node" "8.5.5"
+    "@remix-run/node-fetch-server" "^1.1.0"
     babel-dead-code-elimination "^1.0.12"
     chokidar "^5.0.0"
     dedent "^1.7.2"
@@ -1305,27 +1305,28 @@
     pkg-types "^2.3.1"
     react-refresh "^0.18.0"
     semver "^7.8.1"
+    signal-exit "^4.1.0"
     tinyglobby "^0.2.16"
     valibot "^1.4.1"
 
-"@react-router/fs-routes@8.5.1":
-  version "8.5.1"
-  resolved "https://registry.yarnpkg.com/@react-router/fs-routes/-/fs-routes-8.5.1.tgz#81cb6f84e8fc3e59cb94b0d75f3bbcf761095a09"
-  integrity sha512-rSvu2d33x5aNGYcdevdW9Rtz7gD36Dfz+uFiQYuwIgvSShrf8/eKrg1AwDtXyfA8nak/2oTOeUtqxH7K7GoTug==
+"@react-router/fs-routes@8.5.5":
+  version "8.5.5"
+  resolved "https://registry.yarnpkg.com/@react-router/fs-routes/-/fs-routes-8.5.5.tgz#529c480e2c7f1bb04f757ccf7c795dc289b264a6"
+  integrity sha512-rxXTEfp2LM4NHjHUasP9z4nDzHbozaFA1Lf0gZof4mfOwccmUGbirVN4A791WKjO8cB3LqlfhZUFK78EXMz3Eg==
   dependencies:
     minimatch "^10.2.5"
 
-"@react-router/node@8.5.1":
-  version "8.5.1"
-  resolved "https://registry.yarnpkg.com/@react-router/node/-/node-8.5.1.tgz#6f5ac8fb627f85e43510bba21c7882e2d73cc8b8"
-  integrity sha512-hEr3YFQaSoQL8T85+DqNOpdDLfuD2mKEeGdQAEvfix2bQdCtcpatE0uzB3zYidIUex0iEJG/eOZdAjLrzlJrjA==
+"@react-router/node@8.5.5":
+  version "8.5.5"
+  resolved "https://registry.yarnpkg.com/@react-router/node/-/node-8.5.5.tgz#3e8b6dfa06cf2a29088199a4c6c68f1dd0699bbc"
+  integrity sha512-+ZEEl6OHtw8Wj2OieiKt/dnVockL3fyJMSQAkwk9Httbbnl/mzK1BgLXd/K4dPggq2c6B0gVcHF7zZrkrWJEXw==
   dependencies:
-    "@remix-run/node-fetch-server" "^0.14.1"
+    "@remix-run/node-fetch-server" "^1.1.0"
 
-"@remix-run/node-fetch-server@^0.14.1":
-  version "0.14.2"
-  resolved "https://registry.yarnpkg.com/@remix-run/node-fetch-server/-/node-fetch-server-0.14.2.tgz#a5d27e3b80dbaf2a421ceaeaa3eb6a8b55aa6357"
-  integrity sha512-1cpM/f5i1ka/9CUMBwZXZp7Bn92x8VQjzg+F4eEe88DlVdNHkAKrf/vvbZoYgdkfy2bWHtGC6LQGLmojEqOF4Q==
+"@remix-run/node-fetch-server@^1.1.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@remix-run/node-fetch-server/-/node-fetch-server-1.2.0.tgz#c24eca10e293becb50186f77a48fc5228f0792b1"
+  integrity sha512-+TCBMOsMqRc01Tsaw2IRNvPJ2OXEOUJlYbmHm7quy1PBIL+XwfQkmU2D7Oxo2BKA8RQ6Ca3G7Jr2pz1Xe8zo4A==
 
 "@remix-run/route-pattern@^0.22.1":
   version "0.22.1"
@@ -3112,10 +3113,10 @@ react-refresh@^0.18.0:
   resolved "https://registry.yarnpkg.com/react-refresh/-/react-refresh-0.18.0.tgz#2dce97f4fe932a4d8142fa1630e475c1729c8062"
   integrity sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==
 
-react-router@8.5.1:
-  version "8.5.1"
-  resolved "https://registry.yarnpkg.com/react-router/-/react-router-8.5.1.tgz#930df69ce3444240a4a6285c29aeb89aa493814b"
-  integrity sha512-5u1eQ46QjuXjNfEnLwzrnou1Bm5dquO3xjVYkkMYCudtkicD2AQHtx+fvXzPATtPJx8TW6DR1x1TDRqsfHyZBw==
+react-router@8.5.5:
+  version "8.5.5"
+  resolved "https://registry.yarnpkg.com/react-router/-/react-router-8.5.5.tgz#72caa2184556929b931046ed4223eaa81294ce84"
+  integrity sha512-32uuYM/Yc647w2J5x/nbT+WNZbdoqGdUegH0Pg51nXEGdrt5VppHQzQ1V4cACcFMpdf00ohQw16eCGZwpJvATg==
   dependencies:
     "@remix-run/route-pattern" "^0.22.1"
     cookie-es "^3.1.1"
@@ -3295,6 +3296,11 @@ side-channel@^1.1.1:
     side-channel-list "^1.0.1"
     side-channel-map "^1.0.1"
     side-channel-weakmap "^1.0.2"
+
+signal-exit@^4.1.0:
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/signal-exit/-/signal-exit-4.1.0.tgz#952188c1cbd546070e2dd20d0f41c0ae0530cb04"
+  integrity sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==
 
 snake-case@^3.0.4:
   version "3.0.4"
