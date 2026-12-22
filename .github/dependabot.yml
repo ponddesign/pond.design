@@ -26,6 +26,12 @@ updates:
           - '@types/react-dom'
       dev-tooling-minor-patch:
         dependency-type: development
+        # Lockstep packages that are devDependencies (e.g. @react-router/dev)
+        # would otherwise land here and be bumped apart from their group.
+        exclude-patterns:
+          - '@react-router/*'
+          - '@types/react'
+          - '@types/react-dom'
         update-types:
           - minor
           - patch
